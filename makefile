@@ -1,11 +1,13 @@
 CC = gcc
 CFLAGS = -Wall -g
-TARGET = hello
+TARGET = ssi
+SOURCES = ssi.c
 
 all: $(TARGET)
 
-$(TARGET): hello.c
-	$(CC) $(CFLAGS) hello.c -o $(TARGET)
+$(TARGET): $(SOURCES)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCES) -lreadline
 
 clean:
 	rm -f $(TARGET)
+
