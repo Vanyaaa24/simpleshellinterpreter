@@ -1,7 +1,7 @@
 # p1
 
 
-Vanya Singla, V01047173
+Vanya Singla,
 my shell works as an interpreter just like bash
 
 ## Getting started
